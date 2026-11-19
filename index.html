@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffca4d">
+  <title>Glowing Icons | CSS</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <span class="tag">#MZcode</span><span class="tag">#HTML</span><span class="tag">#CSS</span>
+    <div class="creator"><span>♪</span><span>◎</span><span class="youtube">▶</span> MzCode01</div>
+  </header>
+
+  <main>
+    <section class="heading">
+      <h1>Glowing Icons | CSS</h1>
+      <p>Social icons with a little glow on hover</p>
+    </section>
+
+    <section class="icon-card" aria-label="Social media links">
+      <a class="social facebook" href="https://facebook.com/" aria-label="Facebook" target="_blank" rel="noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.3V13h2.8v8z"/></svg>
+      </a>
+      <a class="social instagram" href="https://instagram.com/" aria-label="Instagram" target="_blank" rel="noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4.1"/><circle class="dot" cx="17.7" cy="6.7" r="1"/></svg>
+      </a>
+      <a class="social snapchat" href="https://snapchat.com/" aria-label="Snapchat" target="_blank" rel="noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.4c-3 0-4.7 2.2-4.7 5.2 0 1 .1 2 .2 2.8-.5.4-1.2.4-1.8.2-.7-.2-1.2.1-1.2.7 0 .5.7.8 1.3 1 .7.3 1.3.7 1.2 1.3-.2 1.3-1.8 2.7-3.6 3.1-.6.1-.8.7-.2 1 .8.4 1.8.4 2.5.8.5.3.5 1.1 1.2 1.2.8.1 1.4-.3 2.1-.1.9.2 1.6 1.7 3 1.7s2.1-1.5 3-1.7c.7-.2 1.3.2 2.1.1.7-.1.7-.9 1.2-1.2.7-.4 1.7-.4 2.5-.8.6-.3.4-.9-.2-1-1.8-.4-3.4-1.8-3.6-3.1-.1-.6.5-1 1.2-1.3.6-.2 1.3-.5 1.3-1 0-.6-.5-.9-1.2-.7-.6.2-1.3.2-1.8-.2.1-.8.2-1.8.2-2.8 0-3-1.7-5.2-4.7-5.2z"/></svg>
+      </a>
+      <a class="social tiktok" href="https://tiktok.com/" aria-label="TikTok" target="_blank" rel="noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.2 2h3.1c.2 2.1 1.4 3.7 3.7 4v3.2a8.5 8.5 0 0 1-3.7-1.1v7.1c0 4-2.7 6.8-6.6 6.8a6.3 6.3 0 0 1-6.5-6.3c0-4 3.5-6.8 7.1-6.2v3.4c-2-.6-3.8.6-3.8 2.7 0 1.6 1.2 3 3 3 1.9 0 3.1-1.3 3.1-3.6V2z"/></svg>
+      </a>
+      <a class="social whatsapp" href="https://whatsapp.com/" aria-label="WhatsApp" target="_blank" rel="noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 2 17.7L.5 23.5l6-1.6a11.8 11.8 0 0 0 14-18.4zM12 21a9.1 9.1 0 0 1-4.6-1.2l-.3-.2-3.5.9.9-3.4-.2-.4A9.1 9.1 0 1 1 12 21zm5-6.8c-.3-.2-1.7-.9-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8.9-1 1.1-.2.2-.4.2-.7.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-.9-2.1c-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.6s1.1 3 1.2 3.2c.2.2 2.2 3.4 5.3 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.1-1.4-.1-.2-.3-.3-.6-.5z"/></svg>
+      </a>
+    </section>
+
+    <section class="code-panels" aria-label="Code used for the glowing icons">
+      <article class="code-panel"><div class="window-dots"><i></i><i></i><i></i><b>HTML</b></div>
+        <pre><code>&lt;div class="icons"&gt;
+  &lt;a href="#" style="--color:#1877F2"&gt;
+    &lt;i class="fa-brands fa-facebook"&gt;&lt;/i&gt;
+  &lt;/a&gt;
+  &lt;a href="#" style="--color:#fd1d1d"&gt;
+    &lt;i class="fa-brands fa-instagram"&gt;&lt;/i&gt;
+  &lt;/a&gt;
+  &lt;a href="#" style="--color:#ffff00"&gt;
+    &lt;i class="fa-brands fa-snapchat"&gt;&lt;/i&gt;
+  &lt;/a&gt;
+  &lt;a href="#" style="--color:#4de8f4"&gt;
+    &lt;i class="fa-brands fa-tiktok"&gt;&lt;/i&gt;
+  &lt;/a&gt;
+  &lt;a href="#" style="--color:#25d366"&gt;
+    &lt;i class="fa-brands fa-whatsapp"&gt;&lt;/i&gt;
+  &lt;/a&gt;
+&lt;/div&gt;</code></pre>
+      </article>
+      <article class="code-panel"><div class="window-dots"><i></i><i></i><i></i><b>CSS</b></div>
+        <pre><code>.icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 500px;
+  height: 300px;
+  padding: 60px;
+}
+
+.icons a {
+  color: var(--color);
+  transition: .3s;
+}
+
+.icons a:hover {
+  text-shadow: 0 0 10px var(--color),
+               0 0 25px var(--color);
+  transform: scale(1.2);
+}</code></pre>
+      </article>
+    </section>
+  </main>
+  <footer>HTML · CSS · INLINE SVG <span>HOVER THE ICONS</span></footer>
+</body>
+</html>
